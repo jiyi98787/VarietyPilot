@@ -8,6 +8,7 @@
     "author": "阿白",
     "project_url": "https://github.com/jiyi98787/VarietyPilot",
     "level": 1,
+    "release": true,
     "system_version": ">=3.0.0",
     "history": {
       "v2.1.17": "修 3 处：分P 写成「第11期（上）」时括号挡住解析，同期上下两集算成同一份内容、后到的那条被当重复吞掉；「加码 / Extra」「沉浸版 / Immersive」认不出类型，当无类型放行可能落错集；副标题末尾的「| 别名」被算进片段名，换个站点写法就重复下载。",
